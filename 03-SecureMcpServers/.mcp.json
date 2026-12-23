@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "incidents": {
+      "command": "dotnet",
+      "args": ["run", "--no-build", "--project", "server"],
+      "env": {
+        "INCIDENTS_API_TOKEN": "${INCIDENTS_API_TOKEN}"
+      }
+    }
+  }
+}

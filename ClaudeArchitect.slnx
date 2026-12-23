@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="01-WorkflowsVsAgents/SupportDemo.csproj" />
+  <Project Path="02-SelfHealingTools/SelfHealingDemo.csproj" />
+  <Project Path="03-SecureMcpServers/host/IncidentHost.csproj" />
+  <Project Path="03-SecureMcpServers/server/IncidentServer.csproj" />
+  <Project Path="04-PromptCaching/PromptCaching.csproj" />
+</Solution>
