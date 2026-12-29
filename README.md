@@ -7,7 +7,7 @@ C# code for Claude Architect .NET, the [Dev Skills Unlock](https://www.youtube.c
 | 1. [Your .NET AI Agent Should Be a Workflow](https://youtu.be/IXwxhMNvrcE) | `01-WorkflowsVsAgents/` | a support workflow with a 50 EUR refund limit written in C#, and an agent loop that stops after 5 iterations |
 | 2. [Why Your AI Tools Fail](https://youtu.be/hHe510xZNII) | `02-SelfHealingTools/` | strict tool schemas, errors that tell Claude what to do next, an ownership check in code, and a circuit breaker that hands over to a human after 3 failures in a row |
 | 3. [Stop Prompt Injection in .NET MCP Servers](https://youtu.be/_Pqo-2Zk_Cg) | `03-SecureMcpServers/` | a read-only MCP server, tool output wrapped as untrusted data, and an approval callback that runs before anything is posted |
-| 4. Prompt caching and context isolation | `04-PromptCaching/` | a cached prompt prefix with the clock kept out of it, and a second Claude call that reads 300 lines of logs and returns a short memo |
+| 4. [Fix Claude Prompt Caching & Context Isolation](https://youtu.be/JUk1OPZG2xo) | `04-PromptCaching/` | a cached prompt prefix with the clock kept out of it, and a second Claude call that reads 300 lines of logs and returns a short memo |
 
 Requires the .NET 10 SDK. Episode 1 calls the Claude API and needs `ANTHROPIC_API_KEY`. The others run without a key, and episodes 2 and 4 can also call Claude if you set one.
 
