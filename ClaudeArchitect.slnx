@@ -4,4 +4,5 @@
   <Project Path="03-SecureMcpServers/host/IncidentHost.csproj" />
   <Project Path="03-SecureMcpServers/server/IncidentServer.csproj" />
   <Project Path="04-PromptCaching/PromptCaching.csproj" />
+  <Project Path="05-GroundedRag/GroundedRag.csproj" />
 </Solution>
